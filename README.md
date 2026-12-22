@@ -149,7 +149,7 @@ flowchart LR
 2. shortens breaks and gently suggests talking to someone trusted if **average mood ≤ 2.5**;
 3. offers a different break after **3 skips** of the same type.
 
-This is simulated in [`Simulated behaviour log.csv`](Simulated%20behaviour%20log.csv) (**simulated data, not real users**). Example: the average mood over days 1–5 is 2.4, so from day 6 the reminder moves to 19:45 and breaks shorten; after three skipped stretches a different break is offered on day 8.
+This is simulated in [`Simulated Behaviour Log.csv`](Simulated%20Behaviour%20Log.csv) (**simulated data, not real users**). Example: the average mood over days 1–5 is 2.4, so from day 6 the reminder moves to 19:45 and breaks shorten; after three skipped stretches a different break is offered on day 8.
 
 **Contextual nudges (simulated notifications):** "Take a tech-free walk" · "5-minute breathing break?" · "Time for a stretch?" · "What went well today?" — each with Start / Snooze / Skip.
 
