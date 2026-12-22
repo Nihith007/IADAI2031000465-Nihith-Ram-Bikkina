@@ -14,9 +14,6 @@
 
 # MindPatch: AI-Assisted Digital Detox and Wellness Planner
 
-# 🌿 MindPatch — AI-Assisted Digital Detox & Wellness Planner
-
-> 🔧 **Before you submit:** paste your two Figma links below, set both to **"Anyone with the link can view"**, then search this file for `[` to make sure no placeholder is left.
 
 ### 🔗 Project links
 | Resource | Link |
