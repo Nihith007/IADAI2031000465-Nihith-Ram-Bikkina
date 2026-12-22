@@ -1,0 +1,9 @@
+day,date,log_time,mood_1_to_5,screen_minutes,busy_from,busy_until,is_busy,rule_plan,final_plan,support_banner,remind_at,completed,skips_of_this_plan_type,adaptation_note
+1,2026-12-14,20:10,2,190,18:00,19:30,No,20-min walk,20-min walk,No,20:10,Yes,0,Default rules (no adaptation yet)
+2,2026-12-15,21:05,3,260,20:30,21:30,Yes,30-min offline block,30-min offline block,No,21:30,Skipped,1,Busy: reminder waits until busy period ends
+3,2026-12-16,20:20,2,100,,,No,5-min breathing,5-min breathing,No,20:20,Yes,0,Default rules
+4,2026-12-17,20:40,4,180,,,No,10-min stretch,10-min stretch,No,20:40,Skipped,1,Default rules
+5,2026-12-18,21:15,1,230,,,No,20-min walk,20-min wind-down,Yes,21:15,Yes,0,After 21:00 walk becomes wind-down; mood 1 shows support banner
+6,2026-12-19,19:50,3,130,,,No,10-min stretch,10-min stretch (shortened to 7 min),No,19:45,Skipped,2,"Day 5 review: most common log hour 20:00 minus 15 min = 19:45; average mood days 1-5 = 2.4 (<=2.5) so breaks shortened and talking to someone trusted suggested"
+7,2026-12-20,19:52,3,150,,,No,10-min stretch,10-min stretch (shortened to 7 min),No,19:45,Skipped,3,Third skip of the same break type recorded
+8,2026-12-21,19:48,3,150,,,No,10-min stretch,5-min breathing (different break offered),No,19:45,Yes,0,Stretch skipped 3 times so a different break is offered
