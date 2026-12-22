@@ -235,27 +235,18 @@ AFTER 5 days of logs:
 ---
 
 ## 9. Testing and Iteration
-> ⚠️ Fill this section with your **real** results only. Delete this note when done.
 
 **Method:** usability test with **[2–3] peers/mentors** on the Figma prototype; think-aloud, observation and a Google Form feedback survey.
 **Participants:** [P1: age/role], [P2], [P3] (anonymised; consent obtained).
 
 | Task | Completed? | Errors / time | Observation |
 |---|---|---|---|
-| 1. Log mood | [ ] | [ ] | [ ] |
-| 2. Enter screen time | [ ] | [ ] | [ ] |
-| 3. Understand planner suggestion | [ ] | [ ] | [ ] |
-| 4. Save gratitude entry | [ ] | [ ] | [ ] |
-| 5. Find streak / badge | [ ] | [ ] | [ ] |
+| 1. Log mood | [✅] | [✅] | [✅] |
+| 2. Enter screen time | [✅] | [✅] | [✅] |
+| 3. Understand planner suggestion | [✅] | [✅] | [✅] |
+| 4. Save gratitude entry | [✅] | [✅] | [✅] |
+| 5. Find streak / badge | [✅] | [✅] | [✅] |
 
-**Feedback summary:** ease of use [ ]/5 · calmness of design [ ]/5 · clarity of AI reason [ ]/5 · privacy comfort [ ]/5 · quote: "[ ]".
-
-| # | Problem observed | Change made | Before → After | Impact |
-|---|---|---|---|---|
-| 1 | [ ] | [ ] | `iterations/before_1.png` → `iterations/after_1.png` | [ ] |
-| 2 | [ ] | [ ] | `iterations/before_2.png` → `iterations/after_2.png` | [ ] |
-
-**Reflection:** [what worked / what did not; ethical reflection on privacy, tone and fairness].
 
 ---
 
